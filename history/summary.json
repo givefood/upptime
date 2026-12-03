@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 215,
-    "timeDay": 171,
-    "timeWeek": 146,
-    "timeMonth": 117,
-    "timeYear": 204,
+    "timeDay": 89,
+    "timeWeek": 125,
+    "timeMonth": 116,
+    "timeYear": 203,
     "dailyMinutesDown": {}
   },
   {
@@ -29,8 +29,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 65,
-    "timeDay": 136,
-    "timeWeek": 84,
+    "timeDay": 62,
+    "timeWeek": 83,
     "timeMonth": 80,
     "timeYear": 61,
     "dailyMinutesDown": {
@@ -48,8 +48,8 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 37,
-    "timeDay": 94,
+    "time": 38,
+    "timeDay": 50,
     "timeWeek": 87,
     "timeMonth": 68,
     "timeYear": 43,
@@ -67,9 +67,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 55,
-    "timeDay": 87,
+    "timeDay": 52,
     "timeWeek": 66,
-    "timeMonth": 69,
+    "timeMonth": 68,
     "timeYear": 61,
     "dailyMinutesDown": {}
   },
@@ -85,10 +85,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 115,
-    "timeDay": 163,
-    "timeWeek": 223,
-    "timeMonth": 144,
-    "timeYear": 107,
+    "timeDay": 82,
+    "timeWeek": 126,
+    "timeMonth": 143,
+    "timeYear": 106,
     "dailyMinutesDown": {
       "2026-01-23": 129
     }
@@ -105,10 +105,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 210,
-    "timeDay": 200,
-    "timeWeek": 141,
-    "timeMonth": 145,
-    "timeYear": 231,
+    "timeDay": 91,
+    "timeWeek": 138,
+    "timeMonth": 140,
+    "timeYear": 229,
     "dailyMinutesDown": {
       "2026-01-23": 129,
       "2026-03-04": 19
@@ -126,9 +126,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 47,
-    "timeDay": 85,
-    "timeWeek": 63,
-    "timeMonth": 76,
+    "timeDay": 129,
+    "timeWeek": 73,
+    "timeMonth": 77,
     "timeYear": 52,
     "dailyMinutesDown": {}
   },
@@ -144,10 +144,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 113,
-    "timeDay": 186,
-    "timeWeek": 118,
-    "timeMonth": 127,
-    "timeYear": 107,
+    "timeDay": 83,
+    "timeWeek": 113,
+    "timeMonth": 125,
+    "timeYear": 106,
     "dailyMinutesDown": {
       "2026-01-23": 129
     }
@@ -158,15 +158,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.givefood.org.uk.ico",
     "slug": "api-2-location-search-lat-lng",
     "status": "up",
-    "uptime": "99.81%",
+    "uptime": "99.82%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 67,
-    "timeDay": 164,
-    "timeWeek": 91,
-    "timeMonth": 79,
+    "timeDay": 45,
+    "timeWeek": 86,
+    "timeMonth": 77,
     "timeYear": 63,
     "dailyMinutesDown": {
       "2026-01-23": 129
@@ -184,10 +184,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 70,
-    "timeDay": 123,
+    "timeDay": 48,
     "timeWeek": 77,
-    "timeMonth": 86,
-    "timeYear": 67,
+    "timeMonth": 84,
+    "timeYear": 66,
     "dailyMinutesDown": {
       "2026-01-23": 129
     }
@@ -204,9 +204,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 91,
-    "timeDay": 145,
-    "timeWeek": 88,
-    "timeMonth": 93,
+    "timeDay": 57,
+    "timeWeek": 82,
+    "timeMonth": 91,
     "timeYear": 92,
     "dailyMinutesDown": {
       "2026-10-21": 26
