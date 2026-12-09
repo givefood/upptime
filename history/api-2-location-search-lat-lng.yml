@@ -1,7 +1,7 @@
 url: https://www.givefood.org.uk/api/2/locations/search/?lat_lng=51.178889,-1.826111
 status: up
 code: 200
-responseTime: 184
-lastUpdated: 2026-12-08T23:00:56.709Z
+responseTime: 77
+lastUpdated: 2026-12-09T23:00:49.907Z
 startTime: 2024-11-09T12:54:32.956Z
 generator: Upptime <https://github.com/upptime/upptime>
